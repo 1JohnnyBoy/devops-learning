@@ -3,6 +3,9 @@ sauvegarde/
 *.save
 *.log
 *.env
+.terraform/
+*.tfstate
+*.tfstate.*
 
 #liste les fichiers et répertoires que Git doit ignorer
 
