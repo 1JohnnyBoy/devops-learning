@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: site
-          image: ghcr.io/1johnnyboy/mon-site:latest
+          image: ghcr.io/1johnnyboy/mon-site:5385142b49a8f8222a7531da16064b2c653e47df
           ports:
             - containerPort: 80
 ---
